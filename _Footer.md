@@ -1,9 +1,9 @@
 ---
 
-For any questions, feedback, or assistance, please feel free to reach out to our GIS team:
+For any questions, feedback, or assistance, please feel free to reach out to our company Unigeo Technology Pvt.Ltd  
 
-- **Email:** gis-team@yourorganization.com
-- **Phone:** +1 (555) 123-4567
+- **Email:** technologyunigeo@gmail.com
+- **Phone:** +91 6370152795
 
 ## Licensing
 
